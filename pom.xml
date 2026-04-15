@@ -1,0 +1,5 @@
+<packaging>war</packaging>
+
+<build>
+    <finalName>sample-webapp</finalName>
+</build>
